@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tim's Coffee Roasters — Alexandria</title>
+  <meta name="description" content="Roasted in Alexandria. Three branches. Eight until midnight." />
+  <meta name="theme-color" content="#0A0A09" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%230A0A09'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='400' fill='%23C9A96A' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500&family=Tajawal:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#menu">Skip to menu</a>
+
+  <header class="site-header" id="site-header">
+    <div class="nav container">
+      <a class="brand" href="#home" aria-label="Tim's Coffee Roasters — Home">
+        <span class="brand__mark">Tim's</span>
+        <span class="brand__sub">Coffee Roasters</span>
+      </a>
+
+      <div class="nav__menu" id="nav-menu">
+        <nav class="nav__links" aria-label="Main navigation">
+          <a href="#menu">Menu</a>
+          <a href="#branches">Branches</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn btn--gold btn--sm nav__cta" href="tel:+2034872028">Call us</a>
+      </div>
+
+      <button class="nav__toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <img class="hero__media" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1920&q=80" alt="Roasted coffee beans" width="1920" height="1280" fetchpriority="high" />
+      <div class="hero__overlay"></div>
+
+      <div class="hero__inner container">
+        <p class="hero__eyebrow reveal">ALEXANDRIA</p>
+
+        <h1 class="hero__title reveal" style="--d:.08s">Tim's Coffee Roasters</h1>
+
+        <p class="hero__line reveal" style="--d:.14s">Three branches. Eight until midnight.</p>
+
+        <div class="hero__links reveal" style="--d:.2s">
+          <a class="link" href="#menu">Menu</a>
+          <a class="link" href="#branches">Branches</a>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#features" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- SHOP STRIP -->
+    <section class="features section" id="features">
+      <div class="container">
+        <div class="strip reveal">
+          <div class="strip__col">
+            <h3 class="strip__label">THREE BRANCHES</h3>
+            <p class="strip__text">El-Horeya Road, Raml Station, Fouad Street</p>
+          </div>
+          <div class="strip__col">
+            <h3 class="strip__label">EVERY DAY</h3>
+            <p class="strip__text">Eight until midnight</p>
+          </div>
+          <div class="strip__col">
+            <h3 class="strip__label">THE MENU</h3>
+            <p class="strip__text">Coffee, matcha, shakes, pastry, dessert</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <p class="eyebrow reveal">MENU</p>
+
+        <div class="tabs reveal" role="tablist" aria-label="Menu sections">
+          <button class="tab is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="tab" type="button" data-filter="coffee" role="tab" aria-selected="false">Coffee</button>
+          <button class="tab" type="button" data-filter="matcha" role="tab" aria-selected="false">Matcha</button>
+          <button class="tab" type="button" data-filter="shake" role="tab" aria-selected="false">Shakes &amp; Iced</button>
+          <button class="tab" type="button" data-filter="bakery" role="tab" aria-selected="false">Pastries</button>
+          <button class="tab" type="button" data-filter="dessert" role="tab" aria-selected="false">Desserts</button>
+        </div>
+
+        <div class="menu__list reveal" id="menu-grid">
+          <!-- Coffee -->
+          <article class="menu-item" data-cat="coffee">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Americano</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">109</span></span>
+            </div>
+            <p class="menu-item__tag">ESPRESSO &amp; WATER</p>
+          </article>
+
+          <article class="menu-item" data-cat="coffee">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Latte</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">129</span></span>
+            </div>
+            <p class="menu-item__tag">ESPRESSO &amp; MILK</p>
+          </article>
+
+          <article class="menu-item" data-cat="coffee">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Cappuccino</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">115</span></span>
+            </div>
+            <p class="menu-item__tag">ESPRESSO &amp; FOAM</p>
+          </article>
+
+          <article class="menu-item" data-cat="coffee">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Vanilla Oat Latte</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">194</span></span>
+            </div>
+            <p class="menu-item__tag">OAT</p>
+          </article>
+
+          <!-- Matcha -->
+          <article class="menu-item" data-cat="matcha">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Matcha Oat Vanilla</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">194</span></span>
+            </div>
+            <p class="menu-item__tag">MATCHA &amp; OAT</p>
+          </article>
+
+          <article class="menu-item" data-cat="matcha">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Matcha Mango</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">169</span></span>
+            </div>
+            <p class="menu-item__tag">MATCHA &amp; FRUIT</p>
+          </article>
+
+          <article class="menu-item" data-cat="matcha">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Matcha White Shake</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">174</span></span>
+            </div>
+            <p class="menu-item__tag">MATCHA &amp; WHITE CHOC</p>
+          </article>
+
+          <!-- Shakes & Iced -->
+          <article class="menu-item" data-cat="shake">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Classic Mojito</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">129</span></span>
+            </div>
+            <p class="menu-item__tag">MINT &amp; LIME</p>
+          </article>
+
+          <article class="menu-item" data-cat="shake">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Iced Tea Peach</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">139</span></span>
+            </div>
+            <p class="menu-item__tag">ICED TEA</p>
+          </article>
+
+          <article class="menu-item" data-cat="shake">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Iced Tea Passion Fruit</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">139</span></span>
+            </div>
+            <p class="menu-item__tag">ICED TEA</p>
+          </article>
+
+          <article class="menu-item" data-cat="shake">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Straw Melon Tea</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">159</span></span>
+            </div>
+            <p class="menu-item__tag">ICED TEA</p>
+          </article>
+
+          <article class="menu-item" data-cat="shake">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Hibiscus Mix Berry</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">124</span></span>
+            </div>
+            <p class="menu-item__tag">HIBISCUS</p>
+          </article>
+
+          <article class="menu-item" data-cat="shake">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Classic Frappe</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">129</span></span>
+            </div>
+            <p class="menu-item__tag">BLENDED</p>
+          </article>
+
+          <!-- Pastries -->
+          <article class="menu-item" data-cat="bakery">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">All Butter Croissant</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">99</span></span>
+            </div>
+            <p class="menu-item__tag">VIENNOISERIE</p>
+          </article>
+
+          <article class="menu-item" data-cat="bakery">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Turkey Croissant</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">219</span></span>
+            </div>
+            <p class="menu-item__tag">SAVOURY</p>
+          </article>
+
+          <article class="menu-item" data-cat="bakery">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Roast Beef Croissant</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">229</span></span>
+            </div>
+            <p class="menu-item__tag">SAVOURY</p>
+          </article>
+
+          <article class="menu-item" data-cat="bakery">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Salmon Croissant</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">298</span></span>
+            </div>
+            <p class="menu-item__tag">SAVOURY</p>
+          </article>
+
+          <article class="menu-item" data-cat="bakery">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Red Rooster Focaccia</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">244</span></span>
+            </div>
+            <p class="menu-item__tag">SANDWICH</p>
+          </article>
+
+          <article class="menu-item" data-cat="bakery">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Caesar Crisp Ciabatta</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">209</span></span>
+            </div>
+            <p class="menu-item__tag">SANDWICH</p>
+          </article>
+
+          <article class="menu-item" data-cat="bakery">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Beef N Buzz Ciabatta</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">299</span></span>
+            </div>
+            <p class="menu-item__tag">SANDWICH</p>
+          </article>
+
+          <!-- Desserts -->
+          <article class="menu-item" data-cat="dessert">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Tiramisu</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">134</span></span>
+            </div>
+            <p class="menu-item__tag">DOLCI</p>
+          </article>
+
+          <article class="menu-item" data-cat="dessert">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Almond Croissant</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">189</span></span>
+            </div>
+            <p class="menu-item__tag">VIENNOISERIE</p>
+          </article>
+
+          <article class="menu-item" data-cat="dessert">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">Chocolate Hazelnut Croissant</h3>
+              <span class="price"><span class="price__cur">EGP</span> <span class="price__value">214</span></span>
+            </div>
+            <p class="menu-item__tag">VIENNOISERIE</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRANCHES -->
+    <section class="branches section" id="branches">
+      <div class="container">
+        <p class="eyebrow reveal">BRANCHES</p>
+
+        <div class="branches__grid">
+          <article class="branch reveal">
+            <div class="branch__media">
+              <img src="assets/branch-elhoreya.jpg" alt="Tim's Coffee Roasters on El-Horeya Road, Alexandria" width="1200" height="900" loading="lazy" />
+            </div>
+            <div class="branch__body">
+              <div class="branch__name">
+                <h3>El-Horeya Road</h3>
+                <span class="branch__tag">Flagship</span>
+              </div>
+              <p class="branch__addr">323 El-Horeya Road, Bab Sharqi, Alexandria</p>
+              <p class="branch__hours">Daily, 8am – midnight</p>
+              <a class="link" href="https://maps.app.goo.gl/MiN2ZEM2vK1VLuB57" target="_blank" rel="noopener">Directions</a>
+            </div>
+          </article>
+
+          <article class="branch reveal" style="--d:.08s">
+            <div class="branch__media">
+              <img src="assets/branch-raml.jpg" alt="Inside the Raml Station branch of Tim's Coffee Roasters" width="1200" height="900" loading="lazy" />
+            </div>
+            <div class="branch__body">
+              <div class="branch__name">
+                <h3>Raml Station</h3>
+              </div>
+              <p class="branch__addr">5 Abdel Hamid Badawi Street, Raml Station, Alexandria</p>
+              <p class="branch__hours">Daily, 8am – midnight</p>
+              <a class="link" href="https://maps.google.com/?cid=6013700071726020189" target="_blank" rel="noopener">Directions</a>
+            </div>
+          </article>
+
+          <article class="branch reveal" style="--d:.16s">
+            <div class="branch__media">
+              <img src="assets/branch-fouad.jpg" alt="A latte at Tim's Coffee Roasters" width="1200" height="900" loading="lazy" />
+            </div>
+            <div class="branch__body">
+              <div class="branch__name">
+                <h3>Fouad Street</h3>
+              </div>
+              <p class="branch__addr">Fouad Street, Alexandria</p>
+              <p class="branch__hours">Daily, 8am – midnight</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand reveal">
+          <span class="brand__mark">Tim's</span>
+          <span class="footer__wordmark">Tim's Coffee Roasters — Alexandria</span>
+          <a class="link" href="tel:+2034872028">Call us</a>
+        </div>
+
+        <div class="footer__col reveal" style="--d:.08s">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+2034872028" dir="ltr">034872028</a></li>
+            <li><a href="mailto:hello@timscoffee.shop" dir="ltr">hello@timscoffee.shop</a></li>
+            <li><a href="https://www.facebook.com/Timscoffee.eg" target="_blank" rel="noopener">Timscoffee.eg</a></li>
+            <li class="footer__addr">El-Horeya Road · Raml Station · Fouad Street</li>
+          </ul>
+        </div>
+
+        <div class="footer__col reveal" style="--d:.16s">
+          <h3>Hours</h3>
+          <ul class="footer__plain">
+            <li>Daily, 8am – midnight</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__fineprint">Demo — images illustrative, details from public sources.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
